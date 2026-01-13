@@ -1,0 +1,257 @@
+*,
+.html{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.nav-container{
+    background-color: rgb(116, 113, 108);
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    
+}
+
+.ul-nav{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    list-style-type: none;
+    padding: 0 15px;
+}
+.li-nav{
+ 
+  padding: 20px; 
+  margin: 5px;  
+  font-size: 30px;
+  padding: 0 15px;
+  
+}
+.a-nav{
+    color:rgb(75, 65, 65);
+    text-decoration: none;
+    font-weight: 100;
+    font-size: medium;
+    
+}
+
+.a-nav:hover{
+    background-color: rgb(209, 199, 183);
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+}
+
+
+.body{
+    background-color: rgb(209, 199, 183);
+
+}
+
+
+
+
+.hero-section {
+    position: relative;
+    height: 70vh;
+    background-image: url("images\ /barista.jpg");/* Ganti dengan gambar kopi kamu */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+}
+
+/* Featured Drinks */
+.featured-drinks {
+    padding: 4rem 5%;
+    text-align: center;
+}
+
+.featured-drinks h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.drinks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.drink-card {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.drink-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.drink-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.drink-card p {
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.drink-card button {
+    background-color: #5d4037; /* Coklat kopi */
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.drink-card button:hover {
+    background-color: #7b5b4e;
+}
+
+.h2{
+    font-family:cursive;
+    font-style: italic;
+}
+
+.puter{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+    margin: 20px;
+    
+}
+.footer{
+    background-color:rgb(116, 113, 108) ;
+}
+
+.menu-page{
+    padding-top: 10vh;
+}
+.menu-intro{
+    text-align: center;
+    padding: 3rem 1rem;
+    background-color: #f8f5f0;
+
+}
+.menu-intro h1 {
+    font-family: 'playfair', serif;
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+.menu-intro p {
+    font-family: 'poppins', sans-serif;
+    color: #6a5d52;
+}
+.menu-section{
+    padding: 4rem 5%;
+}
+
+.section-title{
+    text-align: center;
+    font-family: 'playfair display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #4a3f36;
+}
+
+.menu-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.menu-item{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover{
+    transform: translateY(-5px);
+}
+.menu-item img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+
+}
+.menu-item h3{
+    font-family: 'poppins', sans-serif;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    color: #3d342d;
+}
+.menu-item p{
+    font-family: 'poppins', sans-serif;
+    color: #666;
+    padding: 0 1rem;
+}
+.menu-item .price{
+    display: block;
+    font-family: 'poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #5d4037;
+    margin: 1rem 0 ;
+}
+.why-section{
+    display: flex;              /* aktifkan flexbox */
+    align-items: center;        /* sejajarkan vertikal */
+    justify-content: space-between; /* kasih jarak */
+    padding: 10px;
+    background-color: #564646;
+    height: 300px;
+    
+    
+}
+
+.why{
+    flex: 1;
+    padding: 10px;
+}
+.img-section{
+    
+    flex: 1;                    /* isi separuh kanan */
+    display: flex;
+    justify-content: center;
+    
+
+}
+.img-section img{
+    max-width: 100%;
+    height: 259px;
+    border-radius: 10px;
+
+}
